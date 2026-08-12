@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const btn = document.getElementById("login-demo-btn");
   if (btn) {
     btn.addEventListener("click", () => {
-      alert("Team 1: login accepted!");
+      alert("Team 1: login finished!");
     });
   }
 });
