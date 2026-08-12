@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const btn = document.getElementById("dashboard-demo-btn");
   if (btn) {
     btn.addEventListener("click", () => {
-      alert("Team 2: dashboard clicked!");
+      alert("Team 2: dashboard clicked again!");
     });
   }
 });
