@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Project Dashboard</title>
+<link rel="stylesheet" href="shared/base.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>Team Project Dashboard</h1>
+    <p>Four features, four teams, one app.</p>
+  </header>
+
+  <main class="app-grid">
+    <!-- Each team's card mounts into its own slot below. -->
+    <!-- Do not remove these slot divs — teams render into them by id. -->
+    <section id="slot-login" class="team-slot"></section>
+    <section id="slot-dashboard" class="team-slot"></section>
+    <section id="slot-api" class="team-slot"></section>
+    <section id="slot-notifications" class="team-slot"></section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Built by 4 teams · merged on <code>main</code></p>
+  </footer>
+
+  <!-- Shared base first -->
+  <script src="shared/app.js"></script>
+
+  <!-- Each team's own script. Every team ONLY edits its own file below. -->
+  <script src="teams/team1-login/login.js"></script>
+  <script src="teams/team2-dashboard/dashboard.js"></script>
+  <script src="teams/team3-api/api.js"></script>
+  <script src="teams/team4-notifications/notifications.js"></script>
+
+</body>
+</html>
